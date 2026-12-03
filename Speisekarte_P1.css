@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Webseite mit linker Kapitel-Navigation</title>
+  <style>
+    /* Grundlegendes Layout mit CSS Grid */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background-color: #f4f4f9;
+    }
+
+    .layout-container {
+      display: grid;
+      grid-template-columns: 200px 1fr; /* Links 335px, rechts der Hauptinhalt */
+      min-height: 100vh;
+      align-items: start;
+      }
+
+    /* Linke Sidebar für die Kapitel */
+      aside.sidebar {
+      background-color: #2c3e50;
+      color: #fff;
+      padding: 0;
+      margin: 0;
+      position: sticky;
+      top: 1rem
+      <p style="top: 0;"[[%ask:Style]]" class="[[%ask:Class]]">[[%(w:else:)]]</p>
+      height: 60vh;
+      overflow-y: auto;
+      top: 5px;
+    } 
+
+
+
+    aside.sidebar h2 {
+      font-size: 1.2rem;
+      margin-bottom: 1.5rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #1abc9c;
+    }
+
+    aside.sidebar nav ul {
+      list-style: none;
+    }
+
+    aside.sidebar nav ul li {
+      margin-bottom: 0.8rem;
+    }
+
+    aside.sidebar nav ul li a {
+      color: #ecf0f1;
+      text-decoration: none;
+      display: block;
+      padding: 0.4rem 0.6rem;
+      border-radius: 4px;
+      transition: background 0.2s;
+     }
+
+    aside.sidebar nav ul li a:hover {
+      background-color: #34495e;
+      color: #1abc9c;
+    }
+
+    /* Rechter Hauptbereich */
+    main.content {
+      padding: 3rem;
+      max-width: 900px;
+    }
+
+    section.kapitel {
+      margin-bottom: 3rem;
+      background: #fff;
+      padding: 2rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+      scroll-margin-top: 2rem; /* Abstand beim Anspringen per Anker */
+    }
+
+    section.kapitel h1 {
+      font-size: 1.8rem;
+      margin-bottom: 1rem;
+      color: #2c3e50;
+      border-bottom: 2px solid #1abc9c;
+      padding-bottom: 0.5rem;
+    }
+
+    section.kapitel p {
+      margin-bottom: 1rem;
+    }
+
+    .gesamt-box {
+            position: sticky;
+            top: 20px;
+            bottom: 0;
+            background: #2cc7c9;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 1.3rem;
+            font-weight: bold;
+            border-radius: 6px;
+            box-shadow: 0 -4px 10px rgba(0,0,0,0.1);
+            margin-top: 20px;
+    }
+
+
+
+
+    /* Responsive Anpassung für kleinere Bildschirme (Handy) */
+    @media (max-width: 768px) {
+      .layout-container {
+        grid-template-columns: 1fr;
+      }
+      aside.sidebar {
+        position: relative;
+        height: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+
